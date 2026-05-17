@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>Forex Daily Dashboard</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #050816;
+      color: #f5f5f5;
+      margin: 0;
+      padding: 10px;
+    }
+    h1 {
+      font-size: 20px;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .card {
+      background: #111827;
+      border-radius: 10px;
+      padding: 10px;
+    }
+    .card h2 {
+      font-size: 16px;
+      margin: 0 0 8px 0;
+    }
+    .card a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .card a:hover {
+      text-decoration: underline;
+    }
+    @media (min-width: 900px) {
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Forex Daily Dashboard</h1>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Heatmap قدرت/ضعف ارزها</h2>
+      <p>MarketMilk Heatmap</p>
+      <a href="https://marketmilk.babypips.com/heatmap" target="_blank">
+        باز کردن Heatmap
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>Volatility (نوسان روزانه)</h2>
+      <p>MyFXBook Volatility</p>
+      <a href="https://www.myfxbook.com/forex-market/volatility" target="_blank">
+        باز کردن Volatility
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>DXY (شاخص دلار)</h2>
+      <p>TradingView – DXY</p>
+      <a href="https://www.tradingview.com/symbols/TVC-DXY/" target="_blank">
+        باز کردن DXY
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>Top Movers (بیشترین حرکت امروز)</h2>
+      <p>MarketMilk – Top Movers</p>
+      <a href="https://marketmilk.babypips.com/top-movers" target="_blank">
+        باز کردن Top Movers
+      </a>
+    </div>
+  </div>
+</body>
+</html>
